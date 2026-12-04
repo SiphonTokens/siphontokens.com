@@ -1,0 +1,45 @@
+# Checks the SiphonTokens YouTube channel every 6 hours and adds new uploads to the site.
+# Run it right now from GitHub: Actions → "Update videos from YouTube" → Run workflow.
+name: Update videos from YouTube
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write # to save the updated video list
+  pages: write    # to republish the site afterwards
+
+concurrency:
+  group: update-videos
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch the latest uploads
+        run: node scripts/update-videos.mjs
+
+      - name: Save and publish if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- js/videos-auto.js; then
+            echo "No new videos."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add js/videos-auto.js
+          git commit -m "Add new videos from YouTube"
+          git push
+          # Pushes made by this workflow don't always trigger a site rebuild, so ask for one.
+          gh api --method POST "repos/${{ github.repository }}/pages/builds" || echo "Rebuild request skipped"

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videos | SiphonTokens</title>
+  <meta name="description" content="Free video lessons on using AI to make money: prompting, building software with AI, automation and selling digital products.">
+  <link rel="canonical" href="https://siphontokens.com/videos.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SiphonTokens">
+  <meta property="og:title" content="Videos | SiphonTokens">
+  <meta property="og:description" content="Free video lessons on using AI to make money: prompting, building software with AI, automation and selling digital products.">
+  <meta property="og:url" content="https://siphontokens.com/videos.html">
+  <meta property="og:image" content="https://siphontokens.com/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#04060b">
+
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="brand" href="index.html">
+        <img src="assets/logo-160.png" alt="" width="42" height="42">
+        <span class="brand-name">Siphon<span>Tokens</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="videos.html">Videos</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="btn btn-youtube" data-youtube href="https://www.youtube.com/@siphontokens" target="_blank" rel="noopener">Subscribe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Video Library</span>
+        <h1>Learn to make money <span class="gradient-copper">with AI</span></h1>
+        <p class="lead">Every SiphonTokens lesson in one place.<br>Pick a topic, or search for what you want to learn.<br>Click any video to watch it right here.</p>
+      </div>
+    </section>
+
+    <section style="padding-top: 20px;">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filters" id="video-filters" role="group" aria-label="Filter by topic"></div>
+          <label class="search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input type="search" id="video-search" aria-label="Search videos" placeholder="Search lessons..." autocomplete="off">
+          </label>
+        </div>
+        <div class="video-grid" id="video-library"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2>New lessons every week</h2>
+            <p>Subscribe on YouTube and turn on notifications so you catch every new video.</p>
+          </div>
+          <a class="btn btn-youtube" data-youtube href="https://www.youtube.com/@siphontokens" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+            Subscribe
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- VIDEO PLAYER -->
+  <div class="modal" id="video-modal" role="dialog" aria-modal="true" aria-label="Video player">
+    <div class="modal-inner">
+      <button class="modal-close" type="button" aria-label="Close video">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="modal-frame"></div>
+      <div class="modal-title"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img src="assets/logo-160.png" alt="" width="42" height="42">
+            <span class="brand-name">Siphon<span>Tokens</span></span>
+          </a>
+          <p class="footer-tagline">Learn how to turn your AI tokens into money and wealth.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="store.html">Store</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a data-youtube href="https://www.youtube.com/@siphontokens" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="mailto:siphontokens@gmail.com">siphontokens@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> SiphonTokens. All rights reserved.</span>
+        <span>Educational content only. Not financial advice.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/videos-auto.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
